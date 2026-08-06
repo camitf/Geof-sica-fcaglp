@@ -1,0 +1,280 @@
+/* ===========================
+   ESTILO GENERAL
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(180deg, #b4edf1 0%, #dff9fb 100%);
+    color: #00474a;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.header h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 2.8rem;
+    color: #137c80;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #3f7477;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+/* ===========================
+   BARRA DE PROGRESO
+=========================== */
+
+.progreso {
+    max-width: 700px;
+    margin: auto;
+}
+
+.barra {
+    width: 100%;
+    height: 15px;
+    background: rgba(255,255,255,.6);
+    border-radius: 50px;
+    overflow: hidden;
+    box-shadow: inset 0 2px 6px rgba(0,0,0,.08);
+}
+
+#barra-progreso {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg,#0ec5ca,#18e0d8);
+    border-radius: 50px;
+    transition: width .45s ease;
+}
+
+#texto-progreso {
+    margin-top: 12px;
+    color: #176d70;
+    font-weight: 600;
+}
+
+/* ===========================
+   MALLA
+=========================== */
+
+.malla-grid {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.malla-grid::-webkit-scrollbar {
+    height: 10px;
+}
+
+.malla-grid::-webkit-scrollbar-thumb {
+    background: #7fdcdf;
+    border-radius: 20px;
+}
+
+.malla-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* ===========================
+   CADA AÑO
+=========================== */
+
+.semestre {
+
+    min-width: 270px;
+
+    background: rgba(255,255,255,.35);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 20px;
+
+    padding: 22px;
+
+    border: 1px solid rgba(255,255,255,.5);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.08);
+
+    transition: .25s;
+}
+
+.semestre:hover{
+
+    transform: translateY(-5px);
+
+}
+
+.semestre h2{
+
+    color:#116d70;
+
+    text-align:center;
+
+    margin-bottom:18px;
+
+    font-size:1.25rem;
+
+}
+
+.semestre h3{
+
+    margin-top:18px;
+
+    margin-bottom:10px;
+
+    color:#208488;
+
+    font-size:.95rem;
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+
+    padding-bottom:5px;
+
+}
+
+/* ===========================
+   MATERIAS
+=========================== */
+
+.ramo{
+
+    background:white;
+
+    border:1px solid #bdeef1;
+
+    border-radius:14px;
+
+    padding:14px;
+
+    margin-bottom:12px;
+
+    text-align:center;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:
+        transform .20s,
+        box-shadow .20s,
+        background .25s,
+        color .25s;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,.08);
+
+    user-select:none;
+
+}
+
+.ramo:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+
+        0 10px 22px rgba(0,0,0,.12);
+
+}
+
+/* ===========================
+   BLOQUEADO
+=========================== */
+
+.ramo.bloqueado{
+
+    background:#f5f7f8;
+
+    color:#9da8aa;
+
+    border:1px dashed #c8d3d4;
+
+    cursor:not-allowed;
+
+    box-shadow:none;
+
+}
+
+.ramo.bloqueado:hover{
+
+    transform:none;
+
+}
+
+/* ===========================
+   APROBADO
+=========================== */
+
+.ramo.aprobado{
+
+    background:linear-gradient(135deg,#0dc2c9,#14a8ad);
+
+    color:white;
+
+    border:none;
+
+    box-shadow:
+
+        0 8px 20px rgba(13,194,201,.35);
+
+}
+
+.ramo.aprobado::before{
+
+    content:"✔ ";
+
+    font-weight:bold;
+
+}
+
+.ramo.aprobado:hover{
+
+    transform:translateY(-4px) scale(1.02);
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:900px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    .header h1{
+
+        font-size:2.2rem;
+
+    }
+
+    .semestre{
+
+        min-width:250px;
+
+    }
+
+}
